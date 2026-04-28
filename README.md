@@ -48,9 +48,8 @@ Statistical Analysis • Time Series Forecasting • Machine Learning • Featur
 ---
 
 ## 📫 Let's Connect
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email]
-
+- LinkedIn: www.linkedin.com/in/jean-marie-chukwuma-987787119
+- Email: jeanmarie.chukwuma@gmail.com
 ---
 
 ⭐️ Always open to collaboration and learning opportunities!
