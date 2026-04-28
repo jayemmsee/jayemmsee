@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi there 👋, I'm Jean-Marie
 
-<!--
-**jayemmsee/jayemmsee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Data professional with 3+ years of experience working with large datasets in regulated environments. I build data science projects focused on forecasting, machine learning, and data-driven decision making.
 
-Here are some ideas to get you started:
+- 🔍 Interested in Data Science, Machine Learning & Analytics  
+- 📊 Strong foundation in statistics, regression, and time series analysis  
+- 🛠️ Skilled in Python, SQL, and data automation  
+- 🌱 Currently expanding my skills in machine learning and predictive modeling  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧰 Tech Stack
+**Languages & Tools:**  
+Python • SQL • pandas • NumPy • scikit-learn • statsmodels • matplotlib • Tableau  
+
+**Concepts:**  
+Statistical Analysis • Time Series Forecasting • Machine Learning • Feature Engineering • Data Visualization  
+
+---
+
+## 📂 Featured Projects
+
+### 📊 Energy Demand Forecasting
+- Built and evaluated SARIMA and Random Forest models on hourly energy data  
+- Engineered lag features to capture temporal patterns  
+- Reduced RMSE significantly using machine learning approaches  
+- Demonstrated model comparison between statistical and ML methods  
+
+👉 *Tech:* Python, pandas, statsmodels, scikit-learn  
+
+---
+
+### 📉 Customer Churn Prediction *(In Progress)*
+- Building classification models to predict customer churn  
+- Applying data preprocessing pipelines and feature engineering  
+- Evaluating models using precision, recall, F1-score, and ROC-AUC  
+
+👉 *Tech:* Python, scikit-learn  
+
+---
+
+## 📈 What I'm Working On
+- Improving model performance through feature engineering and tuning  
+- Building end-to-end data science projects  
+- Expanding into advanced machine learning techniques  
+
+---
+
+## 📫 Let's Connect
+- LinkedIn: [Your LinkedIn Profile]
+- Email: [Your Email]
+
+---
+
+⭐️ Always open to collaboration and learning opportunities!
